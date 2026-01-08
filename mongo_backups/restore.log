@@ -1,0 +1,119 @@
+2026-01-07 09:12:57 - === Starting Backup Restore ===
+2026-01-07 09:12:57 - Backup file: /app/mongo_backups/2026-01-06/backup_07-00-13.zip
+2026-01-07 09:12:57 - Target: localhost:27017
+2026-01-07 09:12:57 - Database: sampleDB
+2026-01-07 09:12:57 - Backup file found (4.0K)
+2026-01-07 09:12:57 - Extracting backup archive...
+2026-01-07 09:12:58 - ERROR: Failed to extract backup
+2026-01-07 09:25:42 - === Starting Backup Restore ===
+2026-01-07 09:25:42 - Backup file: /app/mongo_backups/2026-01-06/backup_07-00-13.zip
+2026-01-07 09:25:42 - Target: localhost:27017
+2026-01-07 09:25:42 - Database: sampleDB
+2026-01-07 09:25:42 - Backup file found (4.0K)
+2026-01-07 09:25:42 - Extracting backup archive...
+2026-01-07 09:25:43 - ERROR: Failed to extract backup
+2026-01-07 09:31:17 - === Starting Backup Restore ===
+2026-01-07 09:31:17 - Backup file: /app/mongo_backups/2026-01-06/backup_04-39-09.zip
+2026-01-07 09:31:17 - Target: host.docker.internal:27017
+2026-01-07 09:31:17 - Database: gk
+2026-01-07 09:31:17 - Backup file found (4.0K)
+2026-01-07 09:31:17 - Extracting backup archive...
+2026-01-07 09:31:17 - ERROR: Failed to extract backup
+2026-01-07 09:36:44 - === Starting Backup Restore ===
+2026-01-07 09:36:44 - Backup file: /app/mongo_backups/2026-01-06/backup_04-39-09.zip
+2026-01-07 09:36:44 - Target: host.docker.internal:27017
+2026-01-07 09:36:44 - Database: gk
+2026-01-07 09:36:44 - Backup file found (4.0K)
+2026-01-07 09:36:44 - Extracting backup archive...
+warning:  /app/mongo_backups/2026-01-06/backup_04-39-09.zip appears to use backslashes as path separators
+2026-01-07 09:36:44 - Extraction completed
+2026-01-07 09:36:44 - Locating database files...
+2026-01-07 09:36:44 - Contents of extraction directory:
+/app/mongodb_dumps/temp_restore/04-39-09/sampleDB/products.bson
+/app/mongodb_dumps/temp_restore/04-39-09/sampleDB/users.bson
+2026-01-07 09:36:44 - Found database folder: /app/mongodb_dumps/temp_restore/04-39-09/sampleDB
+2026-01-07 09:36:44 - Collections to restore: products users 
+2026-01-07 09:36:44 - Restoring database...
+2026-01-07T09:36:44.919+0000	The --db and --collection flags are deprecated for this use-case; please use --nsInclude instead, i.e. with --nsInclude=${DATABASE}.${COLLECTION}
+2026-01-07T09:36:44.924+0000	building a list of collections to restore from /app/mongodb_dumps/temp_restore/04-39-09/sampleDB dir
+2026-01-07T09:36:44.935+0000	reading metadata for gk.products from /app/mongodb_dumps/temp_restore/04-39-09/sampleDB/products.metadata.json
+2026-01-07T09:36:44.936+0000	reading metadata for gk.users from /app/mongodb_dumps/temp_restore/04-39-09/sampleDB/users.metadata.json
+2026-01-07T09:36:44.979+0000	restoring gk.users from /app/mongodb_dumps/temp_restore/04-39-09/sampleDB/users.bson
+2026-01-07T09:36:44.980+0000	restoring gk.products from /app/mongodb_dumps/temp_restore/04-39-09/sampleDB/products.bson
+2026-01-07T09:36:45.000+0000	finished restoring gk.products (3 documents, 0 failures)
+2026-01-07T09:36:45.000+0000	finished restoring gk.users (9 documents, 0 failures)
+2026-01-07T09:36:45.001+0000	no indexes to restore for collection gk.products
+2026-01-07T09:36:45.001+0000	no indexes to restore for collection gk.users
+2026-01-07T09:36:45.001+0000	12 document(s) restored successfully. 0 document(s) failed to restore.
+2026-01-07 09:36:45 - Restore completed successfully
+2026-01-07 09:36:45 - Verifying restored data...
+2026-01-07 09:36:46 - Verification: Found 2 collections in database 'gk'
+2026-01-07 09:36:46 - Collections: users, products
+2026-01-07 09:36:46 - Cleaning up temp files...
+2026-01-07 09:36:46 - === Restore completed successfully ===
+2026-01-07 11:30:38 - === Starting Backup Restore ===
+2026-01-07 11:30:38 - Backup file: /app/mongo_backups/2026-01-05/backup_06-37-50.zip
+2026-01-07 11:30:38 - Target: host.docker.internal:27017
+2026-01-07 11:30:38 - Database: gk
+2026-01-07 11:30:38 - Backup file found (4.0K)
+2026-01-07 11:30:38 - Extracting backup archive...
+warning:  /app/mongo_backups/2026-01-05/backup_06-37-50.zip appears to use backslashes as path separators
+2026-01-07 11:30:39 - Extraction completed
+2026-01-07 11:30:39 - Locating database files...
+2026-01-07 11:30:39 - Contents of extraction directory:
+/app/mongodb_dumps/temp_restore/06-37-50/sampleDB/products.bson
+/app/mongodb_dumps/temp_restore/06-37-50/sampleDB/users.bson
+2026-01-07 11:30:39 - Found database folder: /app/mongodb_dumps/temp_restore/06-37-50/sampleDB
+2026-01-07 11:30:39 - Collections to restore: products users 
+2026-01-07 11:30:39 - Restoring database...
+2026-01-07T11:30:39.696+0000	The --db and --collection flags are deprecated for this use-case; please use --nsInclude instead, i.e. with --nsInclude=${DATABASE}.${COLLECTION}
+2026-01-07T11:30:39.740+0000	building a list of collections to restore from /app/mongodb_dumps/temp_restore/06-37-50/sampleDB dir
+2026-01-07T11:30:39.844+0000	reading metadata for gk.users from /app/mongodb_dumps/temp_restore/06-37-50/sampleDB/users.metadata.json
+2026-01-07T11:30:39.852+0000	reading metadata for gk.products from /app/mongodb_dumps/temp_restore/06-37-50/sampleDB/products.metadata.json
+2026-01-07T11:30:39.871+0000	dropping collection gk.users before restoring
+2026-01-07T11:30:39.871+0000	dropping collection gk.products before restoring
+2026-01-07T11:30:39.946+0000	restoring gk.products from /app/mongodb_dumps/temp_restore/06-37-50/sampleDB/products.bson
+2026-01-07T11:30:39.946+0000	restoring gk.users from /app/mongodb_dumps/temp_restore/06-37-50/sampleDB/users.bson
+2026-01-07T11:30:39.981+0000	finished restoring gk.products (3 documents, 0 failures)
+2026-01-07T11:30:39.983+0000	finished restoring gk.users (9 documents, 0 failures)
+2026-01-07T11:30:39.983+0000	no indexes to restore for collection gk.users
+2026-01-07T11:30:39.983+0000	no indexes to restore for collection gk.products
+2026-01-07T11:30:39.983+0000	12 document(s) restored successfully. 0 document(s) failed to restore.
+2026-01-07 11:30:39 - Restore completed successfully
+2026-01-07 11:30:39 - Verifying restored data...
+2026-01-07 11:30:41 - Verification: Found 2 collections in database 'gk'
+2026-01-07 11:30:42 - Collections: users, products
+2026-01-07 11:30:42 - Cleaning up temp files...
+2026-01-07 11:30:42 - === Restore completed successfully ===
+2026-01-08 05:03:19 - === Starting Backup Restore ===
+2026-01-08 05:03:19 - Backup file: /app/mongo_backups/2026-01-06/backup_07-00-13.zip
+2026-01-08 05:03:19 - Target: host.docker.internal:27017
+2026-01-08 05:03:19 - Database: gokulDB
+2026-01-08 05:03:19 - Backup file found (4.0K)
+2026-01-08 05:03:19 - Extracting backup archive...
+warning:  /app/mongo_backups/2026-01-06/backup_07-00-13.zip appears to use backslashes as path separators
+2026-01-08 05:03:19 - Extraction completed
+2026-01-08 05:03:19 - Locating database files...
+2026-01-08 05:03:19 - Contents of extraction directory:
+/app/mongodb_dumps/temp_restore/07-00-13/sampleDB/products.bson
+/app/mongodb_dumps/temp_restore/07-00-13/sampleDB/users.bson
+2026-01-08 05:03:19 - Found database folder: /app/mongodb_dumps/temp_restore/07-00-13/sampleDB
+2026-01-08 05:03:19 - Collections to restore: products users 
+2026-01-08 05:03:19 - Restoring database...
+2026-01-08T05:03:19.912+0000	The --db and --collection flags are deprecated for this use-case; please use --nsInclude instead, i.e. with --nsInclude=${DATABASE}.${COLLECTION}
+2026-01-08T05:03:19.917+0000	building a list of collections to restore from /app/mongodb_dumps/temp_restore/07-00-13/sampleDB dir
+2026-01-08T05:03:19.932+0000	reading metadata for gokulDB.products from /app/mongodb_dumps/temp_restore/07-00-13/sampleDB/products.metadata.json
+2026-01-08T05:03:19.933+0000	reading metadata for gokulDB.users from /app/mongodb_dumps/temp_restore/07-00-13/sampleDB/users.metadata.json
+2026-01-08T05:03:19.954+0000	restoring gokulDB.users from /app/mongodb_dumps/temp_restore/07-00-13/sampleDB/users.bson
+2026-01-08T05:03:19.957+0000	restoring gokulDB.products from /app/mongodb_dumps/temp_restore/07-00-13/sampleDB/products.bson
+2026-01-08T05:03:19.966+0000	finished restoring gokulDB.users (9 documents, 0 failures)
+2026-01-08T05:03:19.968+0000	finished restoring gokulDB.products (3 documents, 0 failures)
+2026-01-08T05:03:19.968+0000	no indexes to restore for collection gokulDB.products
+2026-01-08T05:03:19.968+0000	no indexes to restore for collection gokulDB.users
+2026-01-08T05:03:19.968+0000	12 document(s) restored successfully. 0 document(s) failed to restore.
+2026-01-08 05:03:19 - Restore completed successfully
+2026-01-08 05:03:19 - Verifying restored data...
+2026-01-08 05:03:20 - Verification: Found 3 collections in database 'gokulDB'
+2026-01-08 05:03:20 - Collections: gokul, products, users
+2026-01-08 05:03:20 - Cleaning up temp files...
+2026-01-08 05:03:20 - === Restore completed successfully ===

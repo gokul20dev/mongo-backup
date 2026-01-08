@@ -1,0 +1,107 @@
+const express = require('express');
+const cors = require('cors');
+const { exec } = require('child_process');
+const fs = require('fs');
+const path = require('path');
+const app = express();
+const PORT = 3000;
+
+const CONFIG = {
+  windowsPaths: {
+    syncScript: 'C:\\Scripts\\mongodb-sync.ps1',
+    schedulerScript: 'C:\\Scripts\\set_backup_task.ps1',
+    logFile: 'C:\\mongodb_dumps\\sync_log.txt',
+    backupRoot: 'C:\\mongo_backups'
+  }
+};
+
+app.use(cors());
+app.use(express.json());
+app.use(express.static('public'));
+
+// Dump & Restore (Ubuntu → Windows)
+app.post('/api/sync', (req, res) => {
+  const command = `powershell.exe -ExecutionPolicy Bypass -File "${CONFIG.windowsPaths.syncScript}"`;
+  exec(command, { maxBuffer: 1024 * 1024 * 10 }, (error, stdout, stderr) => {
+    if (error) {
+      return res.status(500).json({
+        success: false,
+        message: 'Sync failed',
+        error: stderr
+      });
+    }
+    res.json({
+      success: true,
+      message: 'Sync completed successfully',
+      output: stdout
+    });
+  });
+});
+
+// Apply Backup Schedule
+app.post('/api/windows/schedule', (req, res) => {
+  const { frequency, backup_date, start_time, end_time } = req.body;
+  const command = `powershell.exe -ExecutionPolicy Bypass -File "${CONFIG.windowsPaths.schedulerScript}" "${frequency}" "${backup_date}" "${start_time}" "${end_time}"`;
+  
+  exec(command, { maxBuffer: 1024 * 1024 * 10 }, (error, stdout, stderr) => {
+    if (error) {
+      return res.status(500).json({
+        success: false,
+        message: 'Failed to apply schedule',
+        error: stderr
+      });
+    }
+    res.json({
+      success: true,
+      message: 'Schedule applied successfully',
+      output: stdout
+    });
+  });
+});
+
+// Search Backups
+app.post('/api/backups/search', (req, res) => {
+  const { startDate, endDate, startTime, endTime } = req.body;
+  const backupRoot = CONFIG.windowsPaths.backupRoot;
+  
+  if (!fs.existsSync(backupRoot)) {
+    return res.json({ backups: [] });
+  }
+
+  let backups = [];
+  const dateFolders = fs.readdirSync(backupRoot, { withFileTypes: true })
+    .filter(d => d.isDirectory())
+    .map(d => d.name);
+
+  for (const dateFolder of dateFolders) {
+    if (startDate && dateFolder < startDate) continue;
+    if (endDate && dateFolder > endDate) continue;
+
+    const datePath = path.join(backupRoot, dateFolder);
+    const zipFiles = fs.readdirSync(datePath)
+      .filter(f => f.endsWith('.zip'));
+
+    for (const zipFile of zipFiles) {
+      const zipPath = path.join(datePath, zipFile);
+      const stats = fs.statSync(zipPath);
+      const fileTime = zipFile.replace('backup_', '').replace('.zip', '').replace(/-/g, ':');
+
+      if (startTime && fileTime < startTime) continue;
+      if (endTime && fileTime > endTime) continue;
+
+      backups.push({
+        name: zipFile,
+        date: dateFolder,
+        time: fileTime,
+        size: (stats.size / 1024 / 1024).toFixed(2) + ' MB',
+        path: zipPath
+      });
+    }
+  }
+
+  res.json({ backups });
+});
+
+app.listen(PORT, () => {
+  console.log(`✅ Server running at http://localhost:${PORT}`);
+});

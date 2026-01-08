@@ -1,0 +1,441 @@
+2025-12-30 05:33:52 - === Starting MongoDB Sync ===
+2025-12-30 05:33:52 - Source: 13.232.196.220 : 27017
+2025-12-30 05:33:52 - Target: localhost : 27017
+2025-12-30 05:33:52 - Database: sampleDB
+2025-12-30 05:33:52 - Testing connection to Ubuntu server...
+2025-12-30 05:33:56 - Connection successful
+2025-12-30 05:33:56 - Taking dump from Ubuntu MongoDB server...
+2025-12-30 05:33:57 - Dump completed successfully
+2025-12-30 05:33:57 - Collections dumped: products, users
+2025-12-30 05:33:57 - Dump size: 0.83 KB
+2025-12-30 05:33:57 - Restoring to local Windows MongoDB server...
+2025-12-30 05:33:58 - Restore completed successfully
+2025-12-30 05:33:58 - Verifying restored data...
+2025-12-30 05:34:01 - Verification complete
+2025-12-30 05:34:01 - Cleaning up old backups (keeping last 5)...
+2025-12-30 05:34:01 - No old backups to clean up
+2025-12-30 05:34:01 - === Sync completed successfully ===
+2025-12-30 05:34:01 - 
+2025-12-30 06:37:49 - === Starting MongoDB Sync ===
+2025-12-30 06:37:49 - Source: 13.232.196.220 : 27017
+2025-12-30 06:37:50 - Target: localhost : 27017
+2025-12-30 06:37:50 - Database: sampleDB
+2025-12-30 06:37:50 - Testing connection to Ubuntu server...
+2025-12-30 06:37:54 - Connection successful
+2025-12-30 06:37:54 - Taking dump from Ubuntu MongoDB server...
+2025-12-30 06:37:55 - Dump completed successfully
+2025-12-30 06:37:55 - Collections dumped: products, users
+2025-12-30 06:37:55 - Dump size: 1.18 KB
+2025-12-30 06:37:55 - Restoring to local Windows MongoDB server...
+2025-12-30 06:37:56 - Restore completed successfully
+2025-12-30 06:37:56 - Verifying restored data...
+2025-12-30 06:37:58 - Verification complete
+2025-12-30 06:37:58 - Cleaning up old backups (keeping last 5)...
+2025-12-30 06:37:58 - No old backups to clean up
+2025-12-30 06:37:58 - === Sync completed successfully ===
+2025-12-30 06:37:58 - 
+2025-12-30 06:49:32 - === Starting MongoDB Sync ===
+2025-12-30 06:49:32 - Source: 13.232.196.220 : 27017
+2025-12-30 06:49:32 - Target: localhost : 27017
+2025-12-30 06:49:32 - Database: sampleDB
+2025-12-30 06:49:32 - Testing connection to Ubuntu server...
+2025-12-30 06:49:40 - Connection successful
+2025-12-30 06:49:40 - Taking dump from Ubuntu MongoDB server...
+2025-12-30 06:49:41 - Dump completed successfully
+2025-12-30 06:49:42 - Collections dumped: products, users
+2025-12-30 06:49:42 - Dump size: 1.18 KB
+2025-12-30 06:49:42 - Restoring to local Windows MongoDB server...
+2025-12-30 06:49:43 - Restore completed successfully
+2025-12-30 06:49:43 - Verifying restored data...
+2025-12-30 06:49:55 - Verification complete
+2025-12-30 06:49:56 - Cleaning up old backups (keeping last 5)...
+2025-12-30 06:49:57 - No old backups to clean up
+2025-12-30 06:49:57 - === Sync completed successfully ===
+2025-12-30 06:49:57 - 
+2025-12-30 06:52:29 - === Starting MongoDB Sync ===
+2025-12-30 06:52:29 - Source: 13.232.196.220 : 27017
+2025-12-30 06:52:32 - Target: localhost : 27017
+2025-12-30 06:52:32 - Database: sampleDB
+2025-12-30 06:52:32 - Testing connection to Ubuntu server...
+2025-12-30 06:52:51 - Connection successful
+2025-12-30 06:52:52 - Taking dump from Ubuntu MongoDB server...
+2025-12-30 06:52:57 - Dump completed successfully
+2025-12-30 06:52:59 - Collections dumped: products, users
+2025-12-30 06:52:59 - Dump size: 1.25 KB
+2025-12-30 06:52:59 - Restoring to local Windows MongoDB server...
+2025-12-30 06:53:01 - Restore completed successfully
+2025-12-30 06:53:01 - Verifying restored data...
+2025-12-30 06:53:09 - Verification complete
+2025-12-30 06:53:09 - Cleaning up old backups (keeping last 5)...
+2025-12-30 06:53:10 - No old backups to clean up
+2025-12-30 06:53:10 - === Sync completed successfully ===
+2025-12-30 06:53:10 - 
+2025-12-30 07:23:01 - === Starting MongoDB Sync ===
+2025-12-30 07:23:01 - Source: 13.232.196.220 : 27017
+2025-12-30 07:23:02 - Target: localhost : 27017
+2025-12-30 07:23:02 - Database: sampleDB
+2025-12-30 07:23:02 - Testing connection to Ubuntu server...
+2025-12-30 07:23:07 - Connection successful
+2025-12-30 07:23:07 - Taking dump from Ubuntu MongoDB server...
+2025-12-30 07:23:08 - Dump completed successfully
+2025-12-30 07:23:08 - Collections dumped: products, users
+2025-12-30 07:23:08 - Dump size: 1.25 KB
+2025-12-30 07:23:08 - Restoring to local Windows MongoDB server...
+2025-12-30 07:23:10 - Restore completed successfully
+2025-12-30 07:23:10 - Verifying restored data...
+2025-12-30 07:23:13 - Verification complete
+2025-12-30 07:23:13 - Cleaning up old backups (keeping last 5)...
+2025-12-30 07:23:13 - No old backups to clean up
+2025-12-30 07:23:13 - === Sync completed successfully ===
+2025-12-30 07:23:13 - 
+2025-12-31 06:44:10 - === Starting MongoDB Sync ===
+2025-12-31 06:44:10 - Source: 13.232.196.220 : 27017
+2025-12-31 06:44:10 - Target: localhost : 27017
+2025-12-31 06:44:10 - Database: sampleDB
+2025-12-31 06:44:10 - Testing connection to Ubuntu server...
+2025-12-31 06:44:50 - Taking dump from Ubuntu MongoDB server...
+2025-12-31 06:45:22 - ERROR: Dump failed - Dump failed with exit code 1
+2025-12-31 06:46:57 - === Starting MongoDB Sync ===
+2025-12-31 06:46:57 - Source: 13.126.3.75 : 27017
+2025-12-31 06:46:57 - Target: localhost : 27017
+2025-12-31 06:46:57 - Database: sampleDB
+2025-12-31 06:46:57 - Testing connection to Ubuntu server...
+2025-12-31 06:47:02 - Connection successful
+2025-12-31 06:47:02 - Taking dump from Ubuntu MongoDB server...
+2025-12-31 06:47:02 - Dump completed successfully
+2025-12-31 06:47:03 - Collections dumped: products, users
+2025-12-31 06:47:03 - Dump size: 1.25 KB
+2025-12-31 06:47:03 - Restoring to local Windows MongoDB server...
+2025-12-31 06:47:05 - Restore completed successfully
+2025-12-31 06:47:05 - Verifying restored data...
+2025-12-31 06:47:09 - Verification complete
+2025-12-31 06:47:09 - Cleaning up old backups (keeping last 5)...
+2025-12-31 06:47:09 - Removed 1 old backup(s)
+2025-12-31 06:47:09 - === Sync completed successfully ===
+2025-12-31 06:47:09 - 
+2025-12-31 08:08:04 - === Starting MongoDB Sync ===
+2025-12-31 08:08:04 - Source: 13.126.3.75 : 27017
+2025-12-31 08:08:05 - Target: localhost : 27017
+2025-12-31 08:08:05 - Database: sampleDB
+2025-12-31 08:08:05 - Testing connection to Ubuntu server...
+2025-12-31 08:08:10 - Connection successful
+2025-12-31 08:08:10 - Taking dump from Ubuntu MongoDB server...
+2025-12-31 08:08:10 - Dump completed successfully
+2025-12-31 08:08:11 - Collections dumped: products, users
+2025-12-31 08:08:11 - Dump size: 1.25 KB
+2025-12-31 08:08:11 - Restoring to local Windows MongoDB server...
+2025-12-31 08:08:12 - Restore completed successfully
+2025-12-31 08:08:12 - Verifying restored data...
+2025-12-31 08:08:14 - Verification complete
+2025-12-31 08:08:14 - Cleaning up old backups (keeping last 5)...
+2025-12-31 08:08:14 - Removed 1 old backup(s)
+2025-12-31 08:08:14 - === Sync completed successfully ===
+2025-12-31 08:08:14 - 
+2026-01-02 04:13:54 - === Starting MongoDB Sync ===
+2026-01-02 04:13:54 - Source: 13.126.3.75 : 27017
+2026-01-02 04:13:54 - Target: localhost : 27017
+2026-01-02 04:13:54 - Database: sampleDB
+2026-01-02 04:13:54 - Testing connection to Ubuntu server...
+2026-01-02 04:14:34 - Taking dump from Ubuntu MongoDB server...
+2026-01-02 04:15:05 - ERROR: Dump failed - Dump failed with exit code 1
+2026-01-02 04:16:25 - === Starting MongoDB Sync ===
+2026-01-02 04:16:25 - Source: 3.109.121.109 : 27017
+2026-01-02 04:16:26 - Target: localhost : 27017
+2026-01-02 04:16:26 - Database: sampleDB
+2026-01-02 04:16:26 - Testing connection to Ubuntu server...
+2026-01-02 04:16:30 - Connection successful
+2026-01-02 04:16:30 - Taking dump from Ubuntu MongoDB server...
+2026-01-02 04:16:30 - Dump completed successfully
+2026-01-02 04:16:31 - Collections dumped: products, users
+2026-01-02 04:16:31 - Dump size: 1.25 KB
+2026-01-02 04:16:31 - Restoring to local Windows MongoDB server...
+2026-01-02 04:16:34 - Restore completed successfully
+2026-01-02 04:16:34 - Verifying restored data...
+2026-01-02 04:16:37 - Verification complete
+2026-01-02 04:16:37 - Cleaning up old backups (keeping last 5)...
+2026-01-02 04:16:38 - Removed 1 old backup(s)
+2026-01-02 04:16:38 - === Sync completed successfully ===
+2026-01-02 04:16:38 - 
+2026-01-02 05:51:06 - === Starting MongoDB Sync ===
+2026-01-02 05:51:06 - Source: 3.109.121.109 : 27017
+2026-01-02 05:51:06 - Target: localhost : 27017
+2026-01-02 05:51:07 - Database: sampleDB
+2026-01-02 05:51:07 - Testing connection to Ubuntu server...
+2026-01-02 05:51:15 - Connection successful
+2026-01-02 05:51:15 - Taking dump from Ubuntu MongoDB server...
+2026-01-02 05:51:17 - Dump completed successfully
+2026-01-02 05:51:18 - Collections dumped: products, users
+2026-01-02 05:51:18 - Dump size: 1.25 KB
+2026-01-02 05:51:18 - Restoring to local Windows MongoDB server...
+2026-01-02 05:51:19 - Restore completed successfully
+2026-01-02 05:51:19 - Verifying restored data...
+2026-01-02 05:51:23 - Verification complete
+2026-01-02 05:51:23 - Cleaning up old backups (keeping last 5)...
+2026-01-02 05:51:23 - Removed 1 old backup(s)
+2026-01-02 05:51:23 - === Sync completed successfully ===
+2026-01-02 05:51:23 - 
+2026-01-02 06:05:41 - === Starting MongoDB Sync ===
+2026-01-02 06:05:42 - Source: 3.109.121.109 : 27017
+2026-01-02 06:05:43 - Target: localhost : 27017
+2026-01-02 06:05:43 - Database: sampleDB
+2026-01-02 06:05:43 - Testing connection to Ubuntu server...
+2026-01-02 06:05:47 - Connection successful
+2026-01-02 06:05:47 - Taking dump from Ubuntu MongoDB server...
+2026-01-02 06:05:48 - Dump completed successfully
+2026-01-02 06:05:48 - Collections dumped: products, users
+2026-01-02 06:05:48 - Dump size: 1.25 KB
+2026-01-02 06:05:48 - Restoring to local Windows MongoDB server...
+2026-01-02 06:05:49 - Restore completed successfully
+2026-01-02 06:05:49 - Verifying restored data...
+2026-01-02 06:05:53 - Verification complete
+2026-01-02 06:05:53 - Cleaning up old backups (keeping last 5)...
+2026-01-02 06:05:53 - Removed 1 old backup(s)
+2026-01-02 06:05:53 - === Sync completed successfully ===
+2026-01-02 06:05:53 - 
+2026-01-02 07:33:22 - === Starting MongoDB Sync ===
+2026-01-02 07:33:22 - Source: 3.109.121.109 : 27017
+2026-01-02 07:33:23 - Target: localhost : 27017
+2026-01-02 07:33:23 - Database: sampleDB
+2026-01-02 07:33:23 - Testing connection to Ubuntu server...
+2026-01-02 07:33:35 - Connection successful
+2026-01-02 07:33:36 - Taking dump from Ubuntu MongoDB server...
+2026-01-02 07:33:38 - Dump completed successfully
+2026-01-02 07:33:39 - Collections dumped: products, users
+2026-01-02 07:33:39 - Dump size: 1.25 KB
+2026-01-02 07:33:39 - Restoring to local Windows MongoDB server...
+2026-01-02 07:33:42 - Restore completed successfully
+2026-01-02 07:33:42 - Verifying restored data...
+2026-01-02 07:34:03 - Verification complete
+2026-01-02 07:34:03 - Cleaning up old backups (keeping last 5)...
+2026-01-02 07:34:05 - Removed 1 old backup(s)
+2026-01-02 07:34:05 - === Sync completed successfully ===
+2026-01-02 07:34:05 - 
+2026-01-05 05:28:51 - === Starting MongoDB Sync from Atlas ===
+2026-01-05 05:28:51 - Source: MongoDB Atlas
+2026-01-05 05:28:52 - Target: localhost : 27017
+2026-01-05 05:28:52 - Database: gokulDB
+2026-01-05 05:28:52 - Testing connection to Atlas...
+2026-01-05 05:29:02 - Atlas connection successful
+2026-01-05 05:29:02 - Taking dump from Atlas MongoDB...
+2026-01-05 05:29:03 - Dump completed successfully
+2026-01-05 05:29:04 - Collections dumped: gokul
+2026-01-05 05:29:04 - Dump size: 0.23 KB
+2026-01-05 05:29:04 - Restoring to local Windows MongoDB server...
+2026-01-05 05:29:06 - Restore completed successfully
+2026-01-05 05:29:06 - Verifying restored data...
+2026-01-05 05:29:07 - Verification complete
+2026-01-05 05:29:07 - Cleaning up old backups (keeping last 5)...
+2026-01-05 05:29:08 - Removed 1 old backup(s)
+2026-01-05 05:29:08 - === Sync completed successfully ===
+2026-01-05 05:29:08 - 
+2026-01-05 07:09:10 - === Starting MongoDB Sync from Atlas ===
+2026-01-05 07:09:10 - Source: MongoDB Atlas
+2026-01-05 07:09:10 - Target: localhost : 27017
+2026-01-05 07:09:10 - Database: gokulDB
+2026-01-05 07:09:10 - Testing connection to Atlas...
+2026-01-05 07:09:17 - Atlas connection successful
+2026-01-05 07:09:17 - Taking dump from Atlas MongoDB...
+2026-01-05 07:09:18 - Dump completed successfully
+2026-01-05 07:09:18 - Collections dumped: gokul
+2026-01-05 07:09:18 - Dump size: 0.29 KB
+2026-01-05 07:09:18 - Restoring to local Windows MongoDB server...
+2026-01-05 07:09:18 - ERROR: Restore failed - The term 'C:\mongodb-tools\mongodb-database-tools-wvcx indows-x86_64-100.10.0\bin\mongorestore.exe' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+2026-01-05 07:14:36 - === Starting MongoDB Sync from Atlas ===
+2026-01-05 07:14:37 - Source: MongoDB Atlas
+2026-01-05 07:14:37 - Target: localhost : 27017
+2026-01-05 07:14:37 - Database: gokulDB
+2026-01-05 07:14:37 - Testing connection to Atlas...
+2026-01-05 07:14:43 - Atlas connection successful
+2026-01-05 07:14:43 - Taking dump from Atlas MongoDB...
+2026-01-05 07:14:45 - Dump completed successfully
+2026-01-05 07:14:45 - Collections dumped: gokul
+2026-01-05 07:14:45 - Dump size: 0.29 KB
+2026-01-05 07:14:45 - Restoring to local Windows MongoDB server...
+2026-01-05 07:14:45 - ERROR: Restore failed - The term 'C:\mongodb-tools\mongodb-database-tools-wvcx indows-x86_64-100.10.0\bin\mongorestore.exe' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+2026-01-05 07:20:28 - === Starting MongoDB Sync from Atlas ===
+2026-01-05 07:20:28 - Source: MongoDB Atlas
+2026-01-05 07:20:29 - Target: localhost : 27017
+2026-01-05 07:20:29 - Database: gokulDB
+2026-01-05 07:20:29 - Testing connection to Atlas...
+2026-01-05 07:20:35 - Atlas connection successful
+2026-01-05 07:20:35 - Taking dump from Atlas MongoDB...
+2026-01-05 07:20:36 - Dump completed successfully
+2026-01-05 07:20:37 - Collections dumped: gokul
+2026-01-05 07:20:37 - Dump size: 0.29 KB
+2026-01-05 07:20:37 - Restoring to local Windows MongoDB server...
+2026-01-05 07:20:37 - ERROR: Restore failed - The term 'C:\mongodb-tools\mongodb-database-tools-wvcx indows-x86_64-100.10.0\bin\mongorestore.exe' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+2026-01-05 07:24:45 - === Starting MongoDB Sync from Atlas ===
+2026-01-05 07:24:45 - Source: MongoDB Atlas
+2026-01-05 07:24:45 - Target: localhost : 27017
+2026-01-05 07:24:45 - Database: gokulDB
+2026-01-05 07:24:45 - Testing connection to Atlas...
+2026-01-05 07:24:50 - Atlas connection successful
+2026-01-05 07:24:50 - Taking dump from Atlas MongoDB...
+2026-01-05 07:24:51 - Dump completed successfully
+2026-01-05 07:24:52 - Collections dumped: gokul
+2026-01-05 07:24:52 - Dump size: 0.29 KB
+2026-01-05 07:24:52 - Restoring to local Windows MongoDB server...
+2026-01-05 07:24:52 - Restore completed successfully
+2026-01-05 07:24:52 - Verifying restored data...
+2026-01-05 07:24:55 - Verification complete
+2026-01-05 07:24:55 - Cleaning up old backups (keeping last 5)...
+2026-01-05 07:24:56 - Removed 4 old backup(s)
+2026-01-05 07:24:56 - === Sync completed successfully ===
+2026-01-05 07:24:56 - 
+2026-01-05 09:48:28 - === Starting MongoDB Sync from Atlas ===
+2026-01-05 09:48:28 - Source: MongoDB Atlas
+2026-01-05 09:48:28 - Target: localhost : 27017
+2026-01-05 09:48:28 - Database: gokulDB
+2026-01-05 09:48:28 - Testing connection to Atlas...
+2026-01-05 09:49:14 - Taking dump from Atlas MongoDB...
+2026-01-05 09:49:48 - ERROR: Dump failed - Dump failed with exit code 1
+2026-01-05 09:51:09 - === Starting MongoDB Sync from Atlas ===
+2026-01-05 09:51:09 - Source: MongoDB Atlas
+2026-01-05 09:51:10 - Target: localhost : 27017
+2026-01-05 09:51:10 - Database: gokulDB
+2026-01-05 09:51:10 - Testing connection to Atlas...
+2026-01-05 09:51:22 - Atlas connection successful
+2026-01-05 09:51:23 - Taking dump from Atlas MongoDB...
+2026-01-05 09:51:24 - === Starting MongoDB Sync from Atlas ===
+2026-01-05 09:51:24 - Source: MongoDB Atlas
+2026-01-05 09:51:24 - Target: localhost : 27017
+2026-01-05 09:51:24 - Database: gokulDB
+2026-01-05 09:51:24 - Testing connection to Atlas...
+2026-01-05 09:51:25 - Collections dumped: gokul
+2026-01-05 09:51:25 - Dump size: 0.29 KB
+2026-01-05 09:51:25 - Restoring to local Windows MongoDB server...
+2026-01-05 09:51:29 - Atlas connection successful
+2026-01-05 09:51:29 - Taking dump from Atlas MongoDB...
+2026-01-05 09:51:30 - Dump completed successfully
+2026-01-05 09:51:30 - Collections dumped: gokul
+2026-01-05 09:51:31 - Dump size: 0.29 KB
+2026-01-05 09:51:31 - Restoring to local Windows MongoDB server...
+2026-01-05 09:51:31 - Restore completed successfully
+2026-01-05 09:51:31 - Verifying restored data...
+2026-01-05 09:51:31 - Verifying restored data...
+2026-01-05 09:51:36 - Verification complete
+2026-01-05 09:51:36 - Cleaning up old backups (keeping last 5)...
+2026-01-05 09:51:36 - Cleaning up old backups (keeping last 5)...
+2026-01-05 09:51:37 - Removed 2 old backup(s)
+2026-01-05 09:51:37 - === Sync completed successfully ===
+2026-01-05 09:51:37 - 
+2026-01-05 09:51:37 - Removed 2 old backup(s)
+2026-01-05 09:51:37 - === Sync completed successfully ===
+2026-01-05 09:51:37 - 
+2026-01-05 09:53:48 - === Starting MongoDB Sync from Atlas ===
+2026-01-05 09:53:49 - Source: MongoDB Atlas
+2026-01-05 09:53:50 - Target: localhost : 27017
+2026-01-05 09:53:50 - Database: gokulDB
+2026-01-05 09:53:50 - Testing connection to Atlas...
+2026-01-05 09:53:56 - Atlas connection successful
+2026-01-05 09:53:56 - Taking dump from Atlas MongoDB...
+2026-01-05 09:53:57 - Dump completed successfully
+2026-01-05 09:53:57 - Collections dumped: gokul
+2026-01-05 09:53:57 - Dump size: 0.29 KB
+2026-01-05 09:53:57 - Restoring to local Windows MongoDB server...
+2026-01-05 09:53:58 - Restore completed successfully
+2026-01-05 09:53:58 - Verifying restored data...
+2026-01-05 09:54:02 - Verification complete
+2026-01-05 09:54:02 - Cleaning up old backups (keeping last 5)...
+2026-01-05 09:54:03 - Removed 1 old backup(s)
+2026-01-05 09:54:03 - === Sync completed successfully ===
+2026-01-05 09:54:03 - 
+2026-01-05 11:11:07 - === Starting MongoDB Sync from Atlas ===
+2026-01-05 11:11:08 - Source: MongoDB Atlas
+2026-01-05 11:11:09 - Target: localhost : 27017
+2026-01-05 11:11:09 - Database: gokulDB
+2026-01-05 11:11:09 - Testing connection to Atlas...
+2026-01-05 11:11:14 - Atlas connection successful
+2026-01-05 11:11:14 - Taking dump from Atlas MongoDB...
+2026-01-05 11:11:15 - Dump completed successfully
+2026-01-05 11:11:15 - Collections dumped: gokul
+2026-01-05 11:11:15 - Dump size: 0.29 KB
+2026-01-05 11:11:15 - Restoring to local Windows MongoDB server...
+2026-01-05 11:11:16 - Restore completed successfully
+2026-01-05 11:11:16 - Verifying restored data...
+2026-01-05 11:11:17 - Verification complete
+2026-01-05 11:11:17 - Cleaning up old backups (keeping last 5)...
+2026-01-05 11:11:17 - Removed 1 old backup(s)
+2026-01-05 11:11:17 - === Sync completed successfully ===
+2026-01-05 11:11:17 - 
+2026-01-07 12:43:43 - === Starting MongoDB Sync from Atlas ===
+2026-01-07 12:43:43 - Source: MongoDB Atlas
+2026-01-07 12:43:43 - Target: localhost:27017
+2026-01-07 12:43:43 - Database: gokulDB
+2026-01-07 12:43:43 - Testing connection to Atlas...
+2026-01-07 12:44:14 - Atlas ping failed (continuing anyway)
+2026-01-07 12:44:14 - Taking dump from Atlas...
+2026-01-07 12:44:44 - ERROR: mongodump failed
+2026-01-08 04:10:42 - === Starting MongoDB Sync from Atlas ===
+2026-01-08 04:10:42 - Source: MongoDB Atlas
+2026-01-08 04:10:42 - Target: localhost:27017
+2026-01-08 04:10:42 - Database: gokulDB
+2026-01-08 04:10:42 - Testing connection to Atlas...
+2026-01-08 04:11:14 - Atlas ping failed (continuing anyway)
+2026-01-08 04:11:14 - Taking dump from Atlas...
+2026-01-08 04:11:44 - ERROR: mongodump failed
+2026-01-08 04:17:54 - === Starting MongoDB Sync from Atlas ===
+2026-01-08 04:17:54 - Source: MongoDB Atlas
+2026-01-08 04:17:54 - Target: localhost:27017
+2026-01-08 04:17:54 - Database: gokulDB
+2026-01-08 04:17:54 - Testing connection to Atlas...
+2026-01-08 04:17:57 - Atlas connection OK
+2026-01-08 04:17:57 - Taking dump from Atlas...
+2026-01-08 04:17:57 - Dump completed successfully
+2026-01-08 04:17:58 - Collections dumped: 1
+2026-01-08 04:17:58 - Dump size: 0
+2026-01-08 04:17:58 - Restoring to local MongoDB...
+2026-01-08 04:18:28 - ERROR: Restore failed
+2026-01-08 04:28:40 - === Starting MongoDB Sync from Atlas ===
+2026-01-08 04:28:40 - Source: MongoDB Atlas
+2026-01-08 04:28:40 - Target: localhost:27017
+2026-01-08 04:28:40 - Database: gokulDB
+2026-01-08 04:28:40 - Testing connection to Atlas...
+2026-01-08 04:28:43 - Atlas connection OK
+2026-01-08 04:28:43 - Taking dump from Atlas...
+2026-01-08 04:28:44 - Dump completed successfully
+2026-01-08 04:28:44 - Collections dumped: 1
+2026-01-08 04:28:44 - Dump size: 0
+2026-01-08 04:28:44 - Restoring to local MongoDB...
+2026-01-08 04:29:14 - ERROR: Restore failed
+2026-01-08 04:39:19 - === Starting MongoDB Sync from Atlas ===
+2026-01-08 04:39:19 - Source: MongoDB Atlas
+2026-01-08 04:39:19 - Target: localhost:27017
+2026-01-08 04:39:19 - Database: gokulDB
+2026-01-08 04:39:19 - Testing connection to Atlas...
+2026-01-08 04:39:22 - Atlas connection OK
+2026-01-08 04:39:22 - Taking dump from Atlas...
+2026-01-08 04:39:23 - Dump completed successfully
+2026-01-08 04:39:23 - Collections dumped: 1
+2026-01-08 04:39:23 - Dump size: 0
+2026-01-08 04:39:23 - Restoring to local MongoDB...
+2026-01-08 04:39:53 - ERROR: Restore failed
+2026-01-08 04:41:53 - === Starting MongoDB Sync from Atlas ===
+2026-01-08 04:41:53 - Source: MongoDB Atlas
+2026-01-08 04:41:53 - Target: localhost:27017
+2026-01-08 04:41:53 - Database: gokulDB
+2026-01-08 04:41:53 - Testing connection to Atlas...
+2026-01-08 04:41:55 - Atlas connection OK
+2026-01-08 04:41:55 - Taking dump from Atlas...
+2026-01-08 04:41:56 - Dump completed successfully
+2026-01-08 04:41:56 - Collections dumped: 1
+2026-01-08 04:41:56 - Dump size: 0
+2026-01-08 04:41:56 - Restoring to local MongoDB...
+2026-01-08 04:42:27 - ERROR: Restore failed
+2026-01-08 05:02:55 - === Starting MongoDB Sync from Atlas ===
+2026-01-08 05:02:55 - Source: MongoDB Atlas
+2026-01-08 05:02:55 - Target: host.docker.internal:27017
+2026-01-08 05:02:55 - Database: gokulDB
+2026-01-08 05:02:55 - Testing connection to Atlas...
+2026-01-08 05:02:57 - Atlas connection OK
+2026-01-08 05:02:57 - Taking dump from Atlas...
+2026-01-08 05:02:57 - Dump completed successfully
+2026-01-08 05:02:57 - Collections dumped: 1
+2026-01-08 05:02:57 - Dump size: 0
+2026-01-08 05:02:57 - Restoring to local MongoDB...
+2026-01-08 05:02:57 - Restore completed successfully
+2026-01-08 05:02:58 - Verifying restored data...
+2026-01-08 05:02:58 - Verification finished
+2026-01-08 05:02:58 - Cleaning old backups (keeping last 5)…
+2026-01-08 05:02:58 - === Sync completed successfully ===
+2026-01-08 05:02:58 - 

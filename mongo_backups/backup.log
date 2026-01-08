@@ -1,0 +1,22 @@
+[12/30/2025 12:11:41] Backup created -> C:\mongo_backups\2025-12-30\backup_12-11-36.zip
+[01/01/2026 00:22:37] Backup created -> C:\mongo_backups\2026-01-01\backup_00-22-32.zip
+[01/02/2026 04:13:10] Backup created -> C:\mongo_backups\2026-01-02\backup_04-12-16.zip
+[01/02/2026 05:00:58] Backup created -> C:\mongo_backups\2026-01-02\backup_05-00-44.zip
+[01/02/2026 05:54:11] Backup created -> C:\mongo_backups\2026-01-02\backup_05-54-06.zip
+[01/02/2026 06:00:40] Backup created -> C:\mongo_backups\2026-01-02\backup_06-00-30.zip
+[01/05/2026 04:37:58] Backup created -> C:\mongo_backups\2026-01-05\backup_04-37-52.zip
+[01/05/2026 05:00:27] Backup created -> C:\mongo_backups\2026-01-05\backup_05-00-20.zip
+[01/05/2026 05:37:55] Backup created -> C:\mongo_backups\2026-01-05\backup_05-37-50.zip
+[01/05/2026 06:00:27] Backup created -> C:\mongo_backups\2026-01-05\backup_06-00-22.zip
+[01/05/2026 06:37:56] Backup created -> C:\mongo_backups\2026-01-05\backup_06-37-50.zip
+[01/05/2026 07:00:53] Backup created -> C:\mongo_backups\2026-01-05\backup_07-00-41.zip
+[01/06/2026 04:39:14] Backup created -> C:\mongo_backups\2026-01-06\backup_04-39-09.zip
+[01/06/2026 07:00:16] Backup created -> C:\mongo_backups\2026-01-06\backup_07-00-13.zip
+[Thu Jan  8 06:00:01 UTC 2026] Backup created for database 'gokulDB' -> /app/mongo_backups/2026-01-08/backup_06-00-01.zip
+[Thu Jan  8 06:11:55 UTC 2026] Starting Atlas backup for database: gokulDB
+[Thu Jan  8 06:11:57 UTC 2026] Dump from Atlas completed
+[Thu Jan  8 06:11:57 UTC 2026] Collections backed up: 1
+[Thu Jan  8 06:11:57 UTC 2026] Backup archived: /app/mongo_backups/2026-01-08/backup_06-11-55.zip
+[Thu Jan  8 06:11:57 UTC 2026] Backup size: 4.0K
+[Thu Jan  8 06:11:57 UTC 2026] Cleaning old backups...
+[Thu Jan  8 06:11:57 UTC 2026] Atlas backup completed successfully for database: gokulDB
